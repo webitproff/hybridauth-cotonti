@@ -54,7 +54,7 @@ foreach ($hybridauth_config['providers'] as $key => $val)
 		$fields = array("{$name}_id", "{$name}_url");
 		foreach ($fields as $field_name)
 		{
-			$temp_array[strtoupper($field_name)] = $user_data['user_' . $field_name];
+			$temp_array[strtoupper($field_name)] = $user_data['user_' . $field_name] ?? '';
 		}
 	}
 }
